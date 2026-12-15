@@ -1028,11 +1028,11 @@ html.pg-open .glasses{display:none!important}
       <a href="index.html#work" aria-haspopup="true">Case Studies</a>
       <div class="dd-menu">
         <a href="misbar-alkawn.html"><b>.01</b>Misbar Alkawn website</a>
-        <a href="hwadi-xp.html"><b>.02</b>Hwadi XP website</a>
-        <a href="film-criticism-conference.html"><b>.03</b>Film Criticism Conference website</a>
-        <a href="schools-portal.html"><b>.04</b>Schools system portal, UAE</a>
-        <a href="mada-exam.html"><b>.05</b>MADA platform</a>
-        <a href="tamoon-app.html"><b>.06</b>Tamoon mobile app</a>
+        <a href="tamoon-app.html"><b>.02</b>Tamoon mobile app</a>
+        <a href="hwadi-xp.html"><b>.03</b>Hwadi XP website</a>
+        <a href="film-criticism-conference.html"><b>.04</b>Film Criticism Conference website</a>
+        <a href="schools-portal.html"><b>.05</b>Schools system portal, UAE</a>
+        <a href="mada-exam.html"><b>.06</b>MADA platform</a>
       </div>
     </li>
     
@@ -1041,7 +1041,7 @@ html.pg-open .glasses{display:none!important}
 <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav>
 <main id="main"><article class="cp">
 <a class="cp-back mono" href="index.html#work">← All case studies</a>
-<span class="mono csm-meta" style="display:block">.06 · Tamoon · Saudi Arabia</span>
+<span class="mono csm-meta" style="display:block">.02 · Tamoon · Saudi Arabia</span>
 <h1>Designing Tamoon, a loyalty-first grocery app for Saudi shoppers</h1>
 <p class="csm-sum">An Arabic-first mobile app for a Saudi supermarket with several branches: a member card for the till, points and vouchers, offers, invoices and branches, in light and dark, for iOS and Android.</p>
 <div class="cp-hero"><img src="images/tamoon-cover.jpg" alt="Tamoon app home screen in Arabic with the loyalty points balance"></div>
@@ -1062,21 +1062,28 @@ html.pg-open .glasses{display:none!important}
 
 <h3>Member card at the till</h3>
 <ul class="csm-did"><li><b>Any scanner:</b> the first version had a QR code only, which fails on 1D laser scanners. A Code 128 barcode and the member number in Latin digits were added under it.</li><li><b>Works offline:</b> the code is generated on the phone and refreshes every 60 seconds, so it still scans with no connection. An amber chip says when the balance was last updated.</li><li><b>One code:</b> vouchers attach to the member code, so the cashier scans once. This replaced a confusing “use my points on this bill” switch.</li><li><b>Status only when it matters:</b> the “active” badge was removed. A badge now appears only for problems, such as a suspended card.</li><li><b>Brightness:</b> the app raises the screen brightness itself, instead of asking the shopper to.</li><li><b>Wallet:</b> the official Apple Wallet and Google Wallet buttons replace a custom one.</li></ul>
-<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-loyalty-card.jpg" alt="Member card direction: default, pick a voucher, voucher attached, offline, suspended and added to Wallet"></div>
 
 <h3>Points and vouchers</h3>
 <ul class="csm-did"><li>The Points tab answers three questions in order: my balance, what I can get now, and what changed. Rewards I can afford come first; locked ones show how many points are missing.</li><li>Redeeming opens a confirm sheet with the cost and the balance after, not a new screen.</li><li>Success is a sheet by default. A full-screen celebration is kept for the first redemption and for high-value rewards.</li><li>The voucher detail looks the same every time it is opened. Its main action attaches the voucher to the member card for the till.</li><li>Status badges follow one rule: one badge per row, only for exceptions, with the same three labels everywhere.</li></ul>
+<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-points.jpg" alt="Points tab direction: member, new member with 0 points, redeem confirm, redeemed and loading"></div>
 
 <h3>Scan: two jobs, one scanner</h3>
 <ul class="csm-did"><li><b>Product barcode:</b> check the price, the offer and the points in a sheet while the camera stays live, so the next scan is instant.</li><li><b>Receipt QR:</b> scan the code on a printed receipt to claim missed points.</li><li><b>No dead ends:</b> camera denied, product not found, receipt already claimed. Each state has its own title and one next step, and manual entry is always one tap away.</li><li>A short haptic, a sound and a green frame confirm every read. The same code is ignored for 3 seconds to avoid double reads.</li></ul>
-<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-scan.jpg" alt="Scan flow: camera permission, scanning, looking up, product found, not in catalogue and manual entry"></div>
+
+<h3>Categories like store aisles</h3>
+<ul class="csm-did"><li>Categories are grouped the way the store is walked: fresh and chilled, pantry and drinks, home and care.</li><li>Each tile is a soft tint of its category colour, with the name at the top and a cut-out photo at the bottom corner. No cards, shadows, counts or offer badges.</li><li><b>Missing photos never break the grid:</b> a tile with no photo shows its icon in the same spot. If more than about a quarter are missing, the whole screen switches to icons so it looks intentional.</li></ul>
+<div class="cp-hero" style="margin-top:16px;max-width:760px"><img src="images/tamoon-categories.jpg" alt="All categories screen with photos, with three missing photos, and in icon mode"></div>
+
+<h3>Branches: which one, is it open, take me there</h3>
+<ul class="csm-did"><li>The first version gave the map about 40% of the screen, though the list was used more. The list now comes first, with the map as a toggle.</li><li>The member’s branch is pinned on top, then branches sorted by distance.</li><li>Each card has one action, directions. Calling and setting a branch moved into the detail sheet, which cut nine buttons on screen down to three.</li><li>Status is one line of text with a dot: open, closing soon, or closed with the next opening time.</li></ul>
+<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-branches.jpg" alt="Branches direction: list, map, branch detail and set as my branch"></div>
 
 <h3>Invoices: one number leads</h3>
 <p>The monthly summary gave three numbers the same weight, so nothing led. I compared four options, each making the month’s spend the hero. A hero total with two chips was recommended for launch, and the six-month bar chart was kept for later, once members have enough history.</p>
 <div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-invoice-summary.jpg" alt="Four visual options for the monthly invoice summary"></div>
 
 <h3>The rest of the app</h3>
-<ol class="csm-steps" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><li><b>Sign in to Home</b><span>Under a second on a good network. No second logo animation, and skeletons only for sections still loading.</span></li><li><b>Branches</b><span>Which branch, is it open, take me there. List first, with the member’s branch pinned on top.</span></li><li><b>Refer a friend</b><span>WhatsApp is the main way to share in Saudi Arabia, so sharing comes first and the code is shown, not typed.</span></li><li><b>Donate points</b><span>An act that can’t be undone, so a licensed partner, a concrete impact and one confirmation.</span></li><li><b>Offline</b><span>Never a full-screen error. An inline banner with retry, while cached offers and the card keep working.</span></li><li><b>iPhone extras</b><span>Apple Wallet pass, Lock Screen, widget, Live Activity and Siri.</span></li></ol>
+<ol class="csm-steps" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><li><b>Sign in to Home</b><span>Under a second on a good network. No second logo animation, and skeletons only for sections still loading.</span></li><li><b>Refer a friend</b><span>WhatsApp is the main way to share in Saudi Arabia, so sharing comes first and the code is shown, not typed.</span></li><li><b>Donate points</b><span>An act that can’t be undone, so a licensed partner, a concrete impact and one confirmation.</span></li><li><b>Offline</b><span>Never a full-screen error. An inline banner with retry, while cached offers and the card keep working.</span></li><li><b>iPhone extras</b><span>Apple Wallet pass, Lock Screen, widget, Live Activity and Siri.</span></li></ol>
 
 <h3>Design system and accessibility</h3>
 <div class="pan"><h4>Color</h4><div class="sws"><div class="sw"><i style="background:#2E7487"></i><b>Teal</b><span class="mono">#2E7487</span><small>Primary actions and the member card</small></div><div class="sw"><i style="background:#1F5866"></i><b>Deep teal</b><span class="mono">#1F5866</span><small>Card gradient and text on light teal</small></div><div class="sw"><i style="background:#F5B027"></i><b>Points gold</b><span class="mono">#F5B027</span><small>Every points surface</small></div><div class="sw"><i style="background:#14262B"></i><b>Ink</b><span class="mono">#14262B</span><small>Text</small></div><div class="sw"><i style="background:#F1EDE5;box-shadow:inset 0 0 0 1px #e6e0d5"></i><b>Sand</b><span class="mono">#F1EDE5</span><small>Muted surfaces and tiles</small></div><div class="sw"><i style="background:#C62828"></i><b>Red</b><span class="mono">#C62828</span><small>Errors and destructive actions</small></div></div><small style="display:block;margin-top:12px;color:var(--muted)">Points text uses a darker gold ink (#8A5A00) on a soft gold background (#FFF6E0), so it stays readable.</small></div>
@@ -1085,12 +1092,12 @@ html.pg-open .glasses{display:none!important}
 
 <h3>One design, four platforms</h3>
 <ul class="csm-did"><li><b>iOS 26:</b> the Liquid Glass tab bar shrinks while scrolling, and headers blur the content under them.</li><li><b>iOS 17–18:</b> a blurred bar with five items and the card button in the centre.</li><li><b>Android:</b> Material 3 navigation with no blur.</li><li><b>Dark mode:</b> every screen has a dark version built from the same tokens.</li></ul>
-<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-screens.jpg" alt="Tamoon splash, home, offers and Apple Wallet card screens"></div>
+<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-screens.jpg" alt="Tamoon splash, home and offers screens, and home in dark mode"></div>
 
 <h3>Rules that carried across screens</h3>
 <ul class="csm-did"><li>A sheet before a new screen: confirmations, results and errors stay in context.</li><li>One main action per card or sheet. Everything else goes one level down.</li><li>Badges for exceptions only, with the same words everywhere.</li><li>Never a full-screen spinner or error. Show what is cached and fill in the rest.</li><li>Product and category photos are AI-generated placeholders until the client’s own photos arrive, and every tile falls back to an icon if a photo is missing.</li></ul>
 </div>
-<div class="cp-nav"><a href="mada-exam.html"><small>← Previous</small>MADA platform</a><span></span></div>
+<div class="cp-nav"><a href="misbar-alkawn.html"><small>← Previous</small>Designing the corporate website for Misbar Alkawn, a software company</a><a href="hwadi-xp.html" style="text-align:right"><small>Next →</small>Designing the website for Hwadi XP, an events and culture company</a></div>
 </article></main>
 <footer id="contact">
   <div class="wrap">
