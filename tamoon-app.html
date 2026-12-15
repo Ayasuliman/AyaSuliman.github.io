@@ -999,7 +999,8 @@ html.pg-open .glasses{display:none!important}
 .cp-hero.plain img{display:block}
 .list2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:0;list-style:none;margin-top:6px}
 .list2 li{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:12px 14px}.list2 b{display:block;color:var(--ink)}.list2 span{color:var(--muted);font-size:.92rem}
-</style></head>
+</style><style>.csm-body .cp-hero{background:#F1EDE5;box-shadow:0 0 0 1px rgba(60,50,30,.08),0 24px 60px -36px rgba(60,50,30,.45);border-radius:22px}.csm-body .cp-hero.narrow{max-width:520px;margin-left:auto;margin-right:auto}</style>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main">
@@ -1065,18 +1066,18 @@ html.pg-open .glasses{display:none!important}
 
 <h3>Points and vouchers</h3>
 <ul class="csm-did"><li>The Points tab answers three questions in order: my balance, what I can get now, and what changed. Rewards I can afford come first; locked ones show how many points are missing.</li><li>Redeeming opens a confirm sheet with the cost and the balance after, not a new screen.</li><li>Success is a sheet by default. A full-screen celebration is kept for the first redemption and for high-value rewards.</li><li>The voucher detail looks the same every time it is opened. Its main action attaches the voucher to the member card for the till.</li><li>Status badges follow one rule: one badge per row, only for exceptions, with the same three labels everywhere.</li></ul>
-<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-points.jpg" alt="Points tab direction: member, new member with 0 points, redeem confirm, redeemed and loading"></div>
+<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-points.jpg" alt="Points tab, redeem confirmation sheet, voucher added sheet and points history"></div>
 
 <h3>Scan: two jobs, one scanner</h3>
 <ul class="csm-did"><li><b>Product barcode:</b> check the price, the offer and the points in a sheet while the camera stays live, so the next scan is instant.</li><li><b>Receipt QR:</b> scan the code on a printed receipt to claim missed points.</li><li><b>No dead ends:</b> camera denied, product not found, receipt already claimed. Each state has its own title and one next step, and manual entry is always one tap away.</li><li>A short haptic, a sound and a green frame confirm every read. The same code is ignored for 3 seconds to avoid double reads.</li></ul>
 
 <h3>Categories like store aisles</h3>
 <ul class="csm-did"><li>Categories are grouped the way the store is walked: fresh and chilled, pantry and drinks, home and care.</li><li>Each tile is a soft tint of its category colour, with the name at the top and a cut-out photo at the bottom corner. No cards, shadows, counts or offer badges.</li><li><b>Missing photos never break the grid:</b> a tile with no photo shows its icon in the same spot. If more than about a quarter are missing, the whole screen switches to icons so it looks intentional.</li></ul>
-<div class="cp-hero" style="margin-top:16px;max-width:760px"><img src="images/tamoon-categories.jpg" alt="All categories screen with photos, with three missing photos, and in icon mode"></div>
+<div class="cp-hero narrow" style="margin-top:16px"><img src="images/tamoon-categories.jpg" alt="All categories screen with photos, and the same screen in icon mode"></div>
 
 <h3>Branches: which one, is it open, take me there</h3>
 <ul class="csm-did"><li>The first version gave the map about 40% of the screen, though the list was used more. The list now comes first, with the map as a toggle.</li><li>The member’s branch is pinned on top, then branches sorted by distance.</li><li>Each card has one action, directions. Calling and setting a branch moved into the detail sheet, which cut nine buttons on screen down to three.</li><li>Status is one line of text with a dot: open, closing soon, or closed with the next opening time.</li></ul>
-<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-branches.jpg" alt="Branches direction: list, map, branch detail and set as my branch"></div>
+<div class="cp-hero" style="margin-top:16px"><img src="images/tamoon-branches.jpg" alt="Branches list, map view and branch detail sheet"></div>
 
 <h3>Invoices: one number leads</h3>
 <p>The monthly summary gave three numbers the same weight, so nothing led. I compared four options, each making the month’s spend the hero. A hero total with two chips was recommended for launch, and the six-month bar chart was kept for later, once members have enough history.</p>
